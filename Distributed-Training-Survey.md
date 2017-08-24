@@ -13,6 +13,7 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 - **Master service** is responsible for coordinating work across one or more "worker services".
 - **Worker service** is the executor of the (sub)graph.
 
+----------------
 
 - A different `*.py` for local / distributed training
 - New custom operators (Global Broadcast, MPI Allreduce) for distributed training: https://arxiv.org/abs/1704.04560
