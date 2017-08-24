@@ -2,7 +2,19 @@
 
 This article surveys how other popular Deep Learning frameworks do distributed training.
 
-Solutions
+## TensorFlow
+
+### Concepts
+
+- **Cluster** is multiple nodes that working on a same objective (e.g., training a neural network).
+- **Task** corresponds to a TensorFlow server running on a node. (I think this concept is not necessary, could be replaced with "TensorFlow server").
+- **Job** (e.g., PS job, trainer job) is formed with a list of tasks doing the same computing. Tasks in that list are typically running on different nodes.
+- **TensorFlow server** is a  process running a tf.train.Server instance, which is a member of a cluster, and exports a "master service" and "worker service".
+- **Master service** is responsible for coordinating work across one or more "worker services".
+- **Worker service** is the executor of the (sub)graph.
+
+
 - A different `*.py` for local / distributed training
 - New custom operators (Global Broadcast, MPI Allreduce) for distributed training: https://arxiv.org/abs/1704.04560
 - Patch TensorFlow, use gRPC + MPI instead of gRPC only: https://github.com/baidu-research/tensorflow-allreduce/blob/master/tensorflow/contrib/mpi/README.md
+
