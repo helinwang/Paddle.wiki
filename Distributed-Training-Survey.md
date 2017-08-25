@@ -30,7 +30,7 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 
 #### Master server does it automatically.
 
-Client send graph to master. Client asks master to trigger the run of certain target. Then the master gets the sub-graph, and place the graphs on different workers, and asks the workers to run the subgraphs.
+Client send graph to master. Client asks master to trigger the run of certain target. Then the master gets the sub-graph, cut them into smaller sub-graphs, insert send / recv OPs, and place the graphs on different workers, and asks the workers to run the subgraphs.
 
 ----------------
 
