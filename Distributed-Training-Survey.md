@@ -13,6 +13,12 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 ## TODO
 - Define user interface, how would user use it?
 
+## Plan
+
+### OP based
+
+What are the necessary OPs?
+
 ## TensorFlow
 
 ### Concepts
