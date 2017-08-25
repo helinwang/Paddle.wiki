@@ -30,6 +30,14 @@ What are the necessary OPs?
 - **Master service** is responsible for coordinating work across one or more "worker services".
 - **Worker service** is the executor of the (sub)graph.
 
+#### Send and Recv
+
+Device (on whichever node) to Device (on whichever node).
+
+- Local CPU to GPU
+- Local GPU to GPU
+- Node to Node
+
 ### Approaches
 
 #### Manually set OP to each device (CPU, GPU on different nodes).
