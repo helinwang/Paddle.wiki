@@ -2,6 +2,9 @@
 
 This article surveys how other popular Deep Learning frameworks do distributed training.
 
+## Ideas
+- Master server, graph re-write?
+
 ## TensorFlow
 
 ### Concepts
