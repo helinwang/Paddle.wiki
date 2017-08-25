@@ -5,6 +5,9 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 ## Ideas
 - Master server, graph re-write?
 
+## TODO
+- Define user interface, how would user use it?
+
 ## TensorFlow
 
 ### Concepts
