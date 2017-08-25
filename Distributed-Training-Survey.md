@@ -24,6 +24,12 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 - **Master service** is responsible for coordinating work across one or more "worker services".
 - **Worker service** is the executor of the (sub)graph.
 
+### Approaches
+
+#### Manually set OP to each device (CPU, GPU on different nodes).
+
+#### Master server does it automatically.
+
 ----------------
 
 - A different `*.py` for local / distributed training
