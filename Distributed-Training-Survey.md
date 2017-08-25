@@ -36,7 +36,7 @@ Device (on whichever node) to Device (on whichever node).
 
 - Local CPU to GPU
 - Local GPU to GPU
-- Node to Node
+- Node to Node (TCP / RDMA)
 
 ### Approaches
 
