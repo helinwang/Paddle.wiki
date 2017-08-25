@@ -8,6 +8,7 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 ## Need
 - Pain point, and how we fix it
   - what if distributed training researcher want to customize the update rule.
+  - model parallel? Need master server.
 
 ## TODO
 - Define user interface, how would user use it?
