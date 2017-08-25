@@ -5,6 +5,10 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 ## Ideas
 - Master server, graph re-write?
 
+## Need
+- Pain point, and how we fix it
+  - what if distributed training researcher want to customize the update rule.
+
 ## TODO
 - Define user interface, how would user use it?
 
