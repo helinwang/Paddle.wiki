@@ -24,7 +24,7 @@ What are the necessary OPs?
 ### Concepts
 
 - **Cluster** is multiple nodes that working on a same objective (e.g., training a neural network).
-- **Task** corresponds to a TensorFlow server running on a node. (I think this concept is not necessary, could be replaced with "TensorFlow server").
+- **Task** corresponds to a TensorFlow server running on a node, could own one or more CPUs / GPUs. (I think this concept is not necessary, could be replaced with "TensorFlow server").
 - **Job** (e.g., PS job, trainer job) is formed with a list of tasks doing the same computing. Tasks in that list are typically running on different nodes.
 - **TensorFlow server** is a  process running a tf.train.Server instance, which is a member of a cluster, and exports a "master service" and "worker service".
 - **Master service** is responsible for coordinating work across one or more "worker services".
