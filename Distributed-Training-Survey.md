@@ -30,6 +30,8 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 
 #### Master server does it automatically.
 
+Client send graph to master, master cuts it. Client asks master to trigger the run of certain target.
+
 ----------------
 
 - A different `*.py` for local / distributed training
