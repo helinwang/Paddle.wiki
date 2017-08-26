@@ -38,6 +38,10 @@ Device (on whichever node) to Device (on whichever node).
 - Local GPU to GPU
 - Node to Node (TCP / RDMA)
 
+#### global_step
+
+`optimizer.minimize` / `optmizer.apply_gradients` takes a `global_step` variable, which increments it by 1.
+
 ### Approaches
 
 #### Manually set OP to each device (CPU, GPU on different nodes).
