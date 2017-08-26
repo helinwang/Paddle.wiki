@@ -30,6 +30,8 @@ What are the necessary OPs?
 - **Master service** is responsible for coordinating work across one or more "worker services".
 - **Worker service** is the executor of the (sub)graph.
 
+[TF single node multiple GPU](https://github.com/petewarden/tensorflow_makefile/blob/master/tensorflow/models/image/cifar10/cifar10_multi_gpu_train.py#L110)
+
 #### Data
 Record reader itself is an OP: https://github.com/tensorflow/models/blob/master/tutorials/image/cifar10/cifar10_input.py#L79
 
