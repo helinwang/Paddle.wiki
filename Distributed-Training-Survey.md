@@ -30,6 +30,13 @@ What are the necessary OPs?
 - **Master service** is responsible for coordinating work across one or more "worker services".
 - **Worker service** is the executor of the (sub)graph.
 
+#### Data
+
+`batch_queue = tf.contrib.slim.prefetch_queue.prefetch_queue(
+          [images, labels], capacity=2 * FLAGS.num_gpus)`
+
+`batch_queue.dequeue` can be called from multiple GPUs.
+
 #### Send and Recv
 
 Device (on whichever node) to Device (on whichever node).
