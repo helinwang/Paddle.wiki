@@ -31,6 +31,7 @@ What are the necessary OPs?
 - **Worker service** is the executor of the (sub)graph.
 
 #### Data
+Record reader itself is an OP: https://github.com/tensorflow/models/blob/master/tutorials/image/cifar10/cifar10_input.py#L79
 
 `batch_queue = tf.contrib.slim.prefetch_queue.prefetch_queue(
           [images, labels], capacity=2 * FLAGS.num_gpus)`
