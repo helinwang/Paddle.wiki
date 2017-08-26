@@ -38,6 +38,10 @@ Device (on whichever node) to Device (on whichever node).
 - Local GPU to GPU
 - Node to Node (TCP / RDMA)
 
+#### Single Node Multiple Cards
+
+`opt.compute_gradients`, `average_gradients` (copy back to CPU), `opt.apply_gradients`.
+
 #### global_step
 
 `optimizer.minimize` / `optmizer.apply_gradients` takes a `global_step` variable, which increments it by 1.
