@@ -37,6 +37,10 @@ What are the necessary OPs?
 
 ## TensorFlow
 
+### The Benefit of All Graph
+
+The program is no longer limited by the host language: the control loop is not controlled by the graph rather than the host language. The host language is just a config file, and other config file (e.g., xml, no need to be in Python) can be used as well.
+
 ### Concepts
 
 - **Cluster** is multiple nodes that working on a same objective (e.g., training a neural network).
