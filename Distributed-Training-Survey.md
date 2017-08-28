@@ -52,6 +52,10 @@ Device (on whichever node) to Device (on whichever node).
 
 `opt.compute_gradients`, `average_gradients` (copy back to CPU), `opt.apply_gradients`.
 
+#### TF modifies the graph
+
+TensorFlow will insert the appropriate data transfers between the jobs (from ps to worker for the forward pass, and from worker to ps for applying gradients).
+
 #### global_step
 
 `optimizer.minimize` / `optmizer.apply_gradients` takes a `global_step` variable, which increments it by 1.
