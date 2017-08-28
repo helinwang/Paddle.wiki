@@ -15,6 +15,10 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 
 ## Plan
 
+### [SyncReplicasOptimizer](https://www.tensorflow.org/api_docs/python/tf/train/SyncReplicasOptimizer)
+
+Op on PS that waits enough gradient, and then apply it the same time to all the parameters.
+
 ### OP based
 
 What are the necessary OPs?
