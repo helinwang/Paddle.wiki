@@ -63,6 +63,20 @@ MonitoredTrainingSession(
 ### Place parameters on PS
 
 [replica_device_setter](https://www.tensorflow.org/api_docs/python/tf/train/replica_device_setter)
+```Python
+# To build a cluster with two ps jobs on hosts ps0 and ps1, and 3 worker
+# jobs on hosts worker0, worker1 and worker2.
+cluster_spec = {
+    "ps": ["ps0:2222", "ps1:2222"],
+    "worker": ["worker0:2222", "worker1:2222", "worker2:2222"]}
+with tf.device(tf.train.replica_device_setter(cluster=cluster_spec)):
+  # Build your graph
+  v1 = tf.Variable(...)  # assigned to /job:ps/task:0
+  v2 = tf.Variable(...)  # assigned to /job:ps/task:1
+  v3 = tf.Variable(...)  # assigned to /job:ps/task:0
+# Run compute
+```
+
 tf.contrib.training.GreedyLoadBalancingStrategy
 
 
