@@ -41,6 +41,25 @@ What are the necessary OPs?
 
 The program is no longer limited by the host language: the control loop is not controlled by the graph rather than the host language. The host language is just a config file, and other config file (e.g., xml, no need to be in Python) can be used as well.
 
+### TF Checkpoint and Save Model
+https://www.tensorflow.org/api_docs/python/tf/train/MonitoredTrainingSession
+```
+MonitoredTrainingSession(
+    master='',
+    is_chief=True,
+    checkpoint_dir=None,
+    scaffold=None,
+    hooks=None,
+    chief_only_hooks=None,
+    save_checkpoint_secs=600,
+    save_summaries_steps=USE_DEFAULT,
+    save_summaries_secs=USE_DEFAULT,
+    config=None,
+    stop_grace_period_secs=120,
+    log_step_count_steps=100
+)
+```
+
 ### Concepts
 
 - **Cluster** is multiple nodes that working on a same objective (e.g., training a neural network).
