@@ -17,7 +17,7 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 
 ### [SyncReplicasOptimizer](https://www.tensorflow.org/api_docs/python/tf/train/SyncReplicasOptimizer)
 
-We need SyncReplicasOptimizer only in **between graph training**, because in **in graph training**, everything is represented as a graph, synchronization is already done by the graph dependency. More [here](https://www.tensorflow.org/deploy/distributed#replicated_training)
+We need SyncReplicasOptimizer only in **between graph training** when doing Sync-SGD, because in **in graph training**, everything is represented as a graph, synchronization is already done by the graph dependency. More [here](https://www.tensorflow.org/deploy/distributed#replicated_training)
 
 Op on PS that waits enough gradient, and then apply it the same time to all the parameters.
 
