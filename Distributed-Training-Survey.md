@@ -19,6 +19,10 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 
 Op on PS that waits enough gradient, and then apply it the same time to all the parameters.
 
+How PS control trainer:
+
+The optimizer adds nodes to the graph to collect gradients and pause the trainers until variables are updated. For the Parameter Server job: 1. An accumulator is created for each variable, and each replica pushes the gradients into the accumulators instead of directly applying them to the variables. 2. Each accumulator averages once enough gradients (replicas_to_aggregate) have been accumulated. 3. Apply the averaged gradients to the variables. **4. Only after all variables have been updated, increment the global step. 5. Only after step 4, pushes global_step in the token_queue, once for each worker replica. The workers can now fetch the global step, use it to update its local_step variable and start the next batch.**
+
 ### OP based
 
 What are the necessary OPs?
