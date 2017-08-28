@@ -60,6 +60,12 @@ MonitoredTrainingSession(
 )
 ```
 
+### Place parameters on PS
+
+[replica_device_setter](https://www.tensorflow.org/api_docs/python/tf/train/replica_device_setter)
+tf.contrib.training.GreedyLoadBalancingStrategy
+
+
 ### Concepts
 
 - **Cluster** is multiple nodes that working on a same objective (e.g., training a neural network).
