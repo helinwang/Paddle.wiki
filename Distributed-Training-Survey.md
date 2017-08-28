@@ -27,6 +27,8 @@ How trainer waits for new model:
 
 For the replicas: 1. Start a step: fetch variables and compute gradients. 2. Once the gradients have been computed, push them into gradient accumulators. Each accumulator will check the staleness and drop the stale. **3. After pushing all the gradients, dequeue an updated value of global_step from the token queue and record that step to its local_step variable. Note that this is effectively a barrier. 4. Start the next batch.**
 
+** How do we want to represent next batch barrier in Sync and Async?
+
 ### OP based
 
 What are the necessary OPs?
