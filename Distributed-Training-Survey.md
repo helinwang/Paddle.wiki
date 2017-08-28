@@ -76,8 +76,7 @@ with tf.device(tf.train.replica_device_setter(cluster=cluster_spec)):
   v3 = tf.Variable(...)  # assigned to /job:ps/task:0
 # Run compute
 ```
-
-tf.contrib.training.GreedyLoadBalancingStrategy
+By default, only Variable ops are placed on ps tasks, and the placement strategy is round-robin over all ps tasks. A custom ps_strategy may be used to do more intelligent placement, such as `tf.contrib.training.GreedyLoadBalancingStrategy`.
 
 
 ### Concepts
