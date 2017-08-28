@@ -52,7 +52,7 @@ Device (on whichever node) to Device (on whichever node).
 
 `opt.compute_gradients`, `average_gradients` (copy back to CPU), `opt.apply_gradients`.
 
-#### TF modifies the graph
+#### TF Modifies The Graph
 
 TensorFlow will insert the appropriate data transfers between the jobs (from ps to worker for the forward pass, and from worker to ps for applying gradients).
 
