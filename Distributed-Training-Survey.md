@@ -18,6 +18,10 @@ This article surveys how other popular Deep Learning frameworks do distributed t
 
 ## Plan
 
+### Send, Recv
+
+Use DNS for parameter re-balance.
+
 ### [SyncReplicasOptimizer](https://www.tensorflow.org/api_docs/python/tf/train/SyncReplicasOptimizer)
 
 We need SyncReplicasOptimizer only in **between graph training** when doing Sync-SGD, because in **in graph training**, everything is represented as a graph, synchronization is already done by the graph dependency. More [here](https://www.tensorflow.org/deploy/distributed#replicated_training)
