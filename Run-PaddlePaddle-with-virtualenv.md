@@ -1,5 +1,5 @@
 1. Login to the dedicated cluster machine.
-1. Create a new virtualenv environment (virtual env is installed by the admin), and enter the environment (use `deactivate` to exit the virtualenv).
+1. Create a new virtualenv environment (virtualenv is installed by the admin), and enter the environment (use `deactivate` to exit the virtualenv).
     ```bash
     virtualenv ~/paddle-train
     cd ~/paddle-train/bin && source activate
