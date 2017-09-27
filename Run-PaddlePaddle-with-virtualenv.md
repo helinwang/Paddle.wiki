@@ -34,7 +34,6 @@
     mv paddlepaddle_gpu-0.10.5-cp27-cp27mu-manylinux1_x86_64.whl  paddlepaddle_gpu-0.10.5-cp27-none-any.whl
     pip install paddlepaddle_gpu-0.10.5-cp27-none-any.whl
     ```
-
 1. Download test script and run
 
     ```bash
