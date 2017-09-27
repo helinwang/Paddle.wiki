@@ -21,8 +21,8 @@
     wget https://pypi.python.org/packages/d6/82/98063eed7cb9c169c24831539fcf286799368cd89f6fd46d4de0430d1fce/recordio-0.1.4-cp27-cp27mu-manylinux1_x86_64.whl#md5=d2ced7eb6e6215fe1972891f10a0b5cb
     mv recordio-0.1.4-cp27-cp27mu-manylinux1_x86_64.whl recordio-0.1.4-cp27-none-any.whl  
     pip install recordio-0.1.4-cp27-none-any.whl 
-    wget https://pypi.python.org/packages/b3/a5/e969e91993badec3b440c4fd144ddaff5cfd4b06f1d29fd75e53f8f3a9a7/numpy-1.13.1-cp27-cp27m-manylinux1_x86_64.whl#md5=7906018278f3471a9a166a3975523ddd
-    mv numpy-1.13.1-cp27-cp27m-manylinux1_x86_64.whl numpy-1.13.1-cp27-none-any.whl
+    wget https://pypi.python.org/packages/5f/d2/9fa0201944933afd6d059f1e32aa6bdb203b23ab62fc823d3adf36295b9a/numpy-1.13.1-cp27-cp27mu-manylinux1_x86_64.whl#md5=de272621d41b7856e1580307be9d1fba
+    mv numpy-1.13.1-cp27-cp27mu-manylinux1_x86_64.whl numpy-1.13.1-cp27-none-any.whl
     pip install numpy-1.13.1-cp27-none-any.whl
     wget https://pypi.python.org/packages/96/90/4e8328119e5fed3145c737beba63567d5557b1a20ffad453391aba95fbe4/opencv_python-3.3.0.10-cp27-cp27mu-manylinux1_x86_64.whl#md5=8c9d2f8bb89f5000142042c303779f82
     mv opencv_python-3.3.0.10-cp27-cp27mu-manylinux1_x86_64.whl opencv_python-3.3.0.10-cp27-none-any.whl 
