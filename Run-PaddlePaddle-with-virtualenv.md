@@ -9,9 +9,8 @@ cd ~/paddle-train/bin && source activate
 - `Pip` checks architecture of the `*.whl` file by name, I am not sure why the cluster does not support the manylinux architecture, we will rename the `*.whl` files.
 
 ```bash
-wget https://pypi.python.org/packages/9c/e4/993661ca20c57307561a14180757a7a3cb30c0283f416ff3040dca7d91d3/protobuf-3.1.0-cp27-cp27mu-manylinux1_x86_64.whl#md5=cdefe5c48a6ec2ef7e174209d0dd1e64
-mv protobuf-3.1.0-cp27-cp27mu-manylinux1_x86_64.whl protobuf-3.1.0-cp27-none-any.whl
-pip install protobuf-3.1.0-cp27-none-any.whl
+wget https://pypi.python.org/packages/b2/30/ab593c6ae73b45a5ef0b0af24908e8aec27f79efcda2e64a3df7af0b92a2/protobuf-3.1.0-py2.py3-none-any.whl#md5=f02742e46128f1e0655b44c33d8c9718
+pip install protobuf-3.1.0-py2.py3-none-any.whl
 wget https://pypi.python.org/packages/13/ce/cba8bf82c8ab538d444ea4ab6f4eb1d80340c7b737d7a8d1f08b429fccae/nltk-3.2.2.tar.gz#md5=4cbb8fd444402cf1847c47ff79dcd917
 pip install nltk-3.2.2.tar.gz
 wget https://pypi.python.org/packages/8b/e7/229a428b8eb9a7f925ef16ff09ab25856efe789410d661f10157919f2ae2/requests-2.9.2-py2.py3-none-any.whl#md5=afecc76f13f3ae5e5dab18ae64c73c84
