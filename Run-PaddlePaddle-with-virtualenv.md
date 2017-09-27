@@ -8,7 +8,7 @@
     cd ~/paddle-train/bin && source activate
     ```
 1. Install PaddlePaddle and dependencies into virtualenv (can skip this step if already installed).
-    - Because the cluster uses a mirrored Pypi index, some package that PaddlePaddle depends is not there, we will download them manually.
+    - Because the cluster uses a mirrored Pypi index, some packages that PaddlePaddle depends on are not there, we will download them manually.
     - `pip` checks architecture of the `*.whl` file by name, I am not sure why the cluster does not support the manylinux architecture, we will rename the `*.whl` files to fix this issue.
 
     ```bash
