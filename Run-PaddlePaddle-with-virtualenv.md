@@ -1,16 +1,10 @@
 1. Login to the dedicated cluster machine.
-1. virtual env is installed by the admin: `virtualenv —version`
+1. Create a new virtualenv environment (virtual env is installed by the admin), and enter the environment (use `deactivate` to exit the virtualenv).
+```bash
+virtualenv ~/paddle-train
+cd ~/paddle-train/bin && source activate
 ```
-13.1.2
-```
-1. `virtualenv ~/paddle-train`
-```
-New python executable in /mnt/home/yaming/paddle-train/bin/python2.7
-Also creating executable in /mnt/home/yaming/paddle-train/bin/python
-Installing setuptools, pip, wheel...done.
-```
-1. `cd ~/paddle-train/bin && source activate` (use `deactivate` to exit the virtualenv)
-1. Install PaddlePaddle in Python virtual env
+1. Install PaddlePaddle in virtualenv
 - Because the cluster uses a mirrored Pypi index, some package that PaddlePaddle depends is not there, we will download manually.
 - `Pip` checks architecture of the `*.whl` file by name, I am not sure why the cluster does not support the manylinux architecture, we will rename the `*.whl` files.
 ```bash
