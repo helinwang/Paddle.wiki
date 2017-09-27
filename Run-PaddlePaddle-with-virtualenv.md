@@ -9,9 +9,6 @@ cd ~/paddle-train/bin && source activate
 - `Pip` checks architecture of the `*.whl` file by name, I am not sure why the cluster does not support the manylinux architecture, we will rename the `*.whl` files.
 
 ```bash
-wget https://pypi.python.org/packages/af/0c/dbe68bb52de57432dfd857ac089be1f5652783859750adfbb0c301ec59d4/paddlepaddle_gpu-0.10.5-cp27-cp27mu-manylinux1_x86_64.whl#md5=3925d29f42c43924f67beaf50fb1dde6
-mv paddlepaddle_gpu-0.10.5-cp27-cp27mu-manylinux1_x86_64.whl  paddlepaddle_gpu-0.10.5-cp27-none-any.whl
-pip install paddlepaddle_gpu-0.10.5-cp27-none-any.whl
 wget https://pypi.python.org/packages/9c/e4/993661ca20c57307561a14180757a7a3cb30c0283f416ff3040dca7d91d3/protobuf-3.1.0-cp27-cp27mu-manylinux1_x86_64.whl#md5=cdefe5c48a6ec2ef7e174209d0dd1e64
 mv protobuf-3.1.0-cp27-cp27mu-manylinux1_x86_64.whl protobuf-3.1.0-cp27-none-any.whl
 pip install protobuf-3.1.0-cp27-none-any.whl
@@ -31,6 +28,9 @@ pip install numpy-1.13.1-cp27-none-any.whl
 wget https://pypi.python.org/packages/96/90/4e8328119e5fed3145c737beba63567d5557b1a20ffad453391aba95fbe4/opencv_python-3.3.0.10-cp27-cp27mu-manylinux1_x86_64.whl#md5=8c9d2f8bb89f5000142042c303779f82
 mv opencv_python-3.3.0.10-cp27-cp27mu-manylinux1_x86_64.whl opencv_python-3.3.0.10-cp27-none-any.whl 
 pip install opencv_python-3.3.0.10-cp27-none-any.whl
+wget https://pypi.python.org/packages/af/0c/dbe68bb52de57432dfd857ac089be1f5652783859750adfbb0c301ec59d4/paddlepaddle_gpu-0.10.5-cp27-cp27mu-manylinux1_x86_64.whl#md5=3925d29f42c43924f67beaf50fb1dde6
+mv paddlepaddle_gpu-0.10.5-cp27-cp27mu-manylinux1_x86_64.whl  paddlepaddle_gpu-0.10.5-cp27-none-any.whl
+pip install paddlepaddle_gpu-0.10.5-cp27-none-any.whl
 ```
 
 1. Download test script and run
