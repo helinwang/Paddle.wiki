@@ -7,6 +7,7 @@ cd ~/paddle-train/bin && source activate
 1. Install PaddlePaddle in virtualenv
 - Because the cluster uses a mirrored Pypi index, some package that PaddlePaddle depends is not there, we will download manually.
 - `Pip` checks architecture of the `*.whl` file by name, I am not sure why the cluster does not support the manylinux architecture, we will rename the `*.whl` files.
+
 ```bash
 wget https://pypi.python.org/packages/af/0c/dbe68bb52de57432dfd857ac089be1f5652783859750adfbb0c301ec59d4/paddlepaddle_gpu-0.10.5-cp27-cp27mu-manylinux1_x86_64.whl#md5=3925d29f42c43924f67beaf50fb1dde6
 mv paddlepaddle_gpu-0.10.5-cp27-cp27mu-manylinux1_x86_64.whl  paddlepaddle_gpu-0.10.5-cp27-none-any.whl
@@ -31,8 +32,9 @@ wget https://pypi.python.org/packages/96/90/4e8328119e5fed3145c737beba63567d5557
 mv opencv_python-3.3.0.10-cp27-cp27mu-manylinux1_x86_64.whl opencv_python-3.3.0.10-cp27-none-any.whl 
 pip install opencv_python-3.3.0.10-cp27-none-any.whl
 ```
+
 1. Download test script and run
-```
+```bash
 wget https://raw.githubusercontent.com/PaddlePaddle/book/develop/01.fit_a_line/train.py
 ~/paddle-train/bin$ LD_LIBRARY_PATH=/tools/cudnn-8.0-linux-x64-v5.0-ga/lib64:/tools/cuda-8.0/lib64:$LD_LIBRARY_PATH WITH_GPU=1 python train.py
 ```
