@@ -1,5 +1,5 @@
 1. Login to the dedicated cluster machine.
-1. Create a new virtualenv environment (can skip this step if already installed)
+1. Create a new virtualenv environment (can skip this step if already installed).
     ```bash
     virtualenv ~/paddle-train
     ```
@@ -7,7 +7,7 @@
     ```bash
     cd ~/paddle-train/bin && source activate
     ```
-1. Install PaddlePaddle and dependencies into virtualenv (can skip this step if already installed)
+1. Install PaddlePaddle and dependencies into virtualenv (can skip this step if already installed).
     - Because the cluster uses a mirrored Pypi index, some package that PaddlePaddle depends is not there, we will download them manually.
     - `pip` checks architecture of the `*.whl` file by name, I am not sure why the cluster does not support the manylinux architecture, we will rename the `*.whl` files to fix this issue.
 
@@ -34,7 +34,7 @@
     mv paddlepaddle_gpu-0.10.5-cp27-cp27mu-manylinux1_x86_64.whl  paddlepaddle_gpu-0.10.5-cp27-none-any.whl
     pip install paddlepaddle_gpu-0.10.5-cp27-none-any.whl
     ```
-1. Download test script and run
+1. Download and run the test script.
 
     ```bash
     wget https://raw.githubusercontent.com/PaddlePaddle/book/develop/01.fit_a_line/train.py
