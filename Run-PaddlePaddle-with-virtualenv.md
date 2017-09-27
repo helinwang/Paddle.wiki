@@ -36,5 +36,5 @@
 
     ```bash
     wget https://raw.githubusercontent.com/PaddlePaddle/book/develop/01.fit_a_line/train.py
-    ~/paddle-train/bin$ LD_LIBRARY_PATH=/tools/cudnn-8.0-linux-x64-v5.0-ga/lib64:/tools/cuda-8.0/lib64:$LD_LIBRARY_PATH WITH_GPU=1 python train.py
+    LD_LIBRARY_PATH=/tools/cudnn-8.0-linux-x64-v5.0-ga/lib64:/tools/cuda-8.0/lib64:$LD_LIBRARY_PATH WITH_GPU=1 python train.py
     ```
