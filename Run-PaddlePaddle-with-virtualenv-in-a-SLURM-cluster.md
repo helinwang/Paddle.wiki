@@ -44,7 +44,9 @@
 ## Run in the SLURM cluster
 
 1. ssh to the interactive node
-ssh helin@svail-3.xxx
+    ```
+    ssh helin@svail-3.xxx
+    ```
 
 1. Allocate the computing nodes
     ```
@@ -62,13 +64,13 @@ ssh helin@svail-3.xxx
 1. ssh to the computing node and do work.
     ```
     $ ssh helin@svail-4.xxx
-    $ wget https://raw.githubusercontent.com/PaddlePaddle/book/develop/01.fit_a_line/train.py
-    $ LD_LIBRARY_PATH=/tools/cudnn-8.0-linux-x64-v5.0-ga/lib64:/tools/cuda-8.0/lib64:$LD_LIBRARY_PATH WITH_GPU=1 python train.py
+    helin@svail-4:~$ wget https://raw.githubusercontent.com/PaddlePaddle/book/develop/01.fit_a_line/train.py
+    helin@svail-4:~$ LD_LIBRARY_PATH=/tools/cudnn-8.0-linux-x64-v5.0-ga/lib64:/tools/cuda-8.0/lib64:$LD_LIBRARY_PATH WITH_GPU=1 python train.py
     ```
 
-1. Release the allocation
+1. Release the allocation (from the interactive node, not the computing node)
     ```
-    xxx@svail-3:~$ exit
+    helin@svail-3:~$ exit
     salloc: Relinquishing job allocation 1031619
     salloc: Job allocation 1031619 has been revoked.
     ```
