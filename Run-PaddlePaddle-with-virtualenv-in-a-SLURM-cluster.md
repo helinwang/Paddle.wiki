@@ -49,6 +49,7 @@
     ```
 
 1. Allocate the computing nodes (from the interactive node)
+
     Argument for `N` is the number of nodes, we can allocate 4 nodes max.
     ```
     helin@svail-3:~$ screen # start a screen so the allocation will not expire
