@@ -43,12 +43,12 @@
 
 ## Run in the SLURM cluster
 
-1. ssh to the interactive node
+1. ssh to the interactive node.
     ```
     $ ssh helin@svail-3.xxx
     ```
 
-1. Allocate the computing nodes (from the interactive node)
+1. Allocate the computing nodes (from the interactive node).
 
     Argument for `N` is the number of nodes, we can allocate 4 nodes max.
     ```
@@ -70,7 +70,7 @@
     helin@svail-4:~$ LD_LIBRARY_PATH=/tools/cudnn-8.0-linux-x64-v5.0-ga/lib64:/tools/cuda-8.0/lib64:$LD_LIBRARY_PATH WITH_GPU=1 python train.py
     ```
 
-1. Release the allocation (from the interactive node, not the computing node)
+1. Release the allocation (from the interactive node, not the computing node).
     ```
     helin@svail-3:~$ exit
     salloc: Relinquishing job allocation 1031619
