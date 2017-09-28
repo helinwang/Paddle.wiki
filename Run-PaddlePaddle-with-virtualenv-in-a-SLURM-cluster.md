@@ -45,7 +45,7 @@
 
 1. ssh to the interactive node
     ```
-    ssh helin@svail-3.xxx
+    $ ssh helin@svail-3.xxx
     ```
 
 1. Allocate the computing nodes (from the interactive node)
