@@ -48,7 +48,7 @@
     ssh helin@svail-3.xxx
     ```
 
-1. Allocate the computing nodes
+1. Allocate the computing nodes (from the interactive node)
     ```
     helin@svail-3:~$ screen # start a screen so the allocation will not expire
     helin@svail-3:~$ salloc --partition=K40x4_Paddle --reservation=Paddle-Paddle -N 1 # argument for N is the number of nodes
