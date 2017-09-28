@@ -49,9 +49,10 @@
     ```
 
 1. Allocate the computing nodes (from the interactive node)
+    argument for `N` is the number of nodes, we can allocate 4 nodes max.
     ```
     helin@svail-3:~$ screen # start a screen so the allocation will not expire
-    helin@svail-3:~$ salloc --partition=K40x4_Paddle --reservation=Paddle-Paddle -N 1 # argument for N is the number of nodes
+    helin@svail-3:~$ salloc --partition=K40x4_Paddle --reservation=Paddle-Paddle -N 1
     salloc: Granted job allocation 1031619
     ```
 
