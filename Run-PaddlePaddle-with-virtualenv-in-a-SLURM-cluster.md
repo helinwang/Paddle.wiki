@@ -52,7 +52,7 @@
 
     Argument for `N` is the number of nodes, we can allocate 4 nodes max.
     ```
-    helin@svail-3:~$ screen # start a screen so the allocation will not expire
+    helin@svail-3:~$ screen # Start a screen so the allocation will not be release accidentally when the ssh connection broke.
     helin@svail-3:~$ salloc --partition=K40x4_Paddle --reservation=Paddle-Paddle -N 1
     salloc: Granted job allocation 1031619
     ```
