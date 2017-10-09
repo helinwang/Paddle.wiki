@@ -43,6 +43,17 @@
 
 ## Run in the SLURM cluster
 
+### Check Available Resource
+```
+helin@svail-3:~$ sinfo
+PARTITION        AVAIL  TIMELIMIT  NODES  STATE NODELIST
+K40x4_Paddle        up 8-04:00:00      4    mix svail-[4-7]
+```
+
+From `TIMELIMIT`, we can see that the allocated resource will be released in 8 days and 4 hours. So **make sure to save the model if your training is longer than the time!**
+
+### Run
+
 1. ssh to the interactive node.
     ```
     $ ssh helin@svail-3.xxx
