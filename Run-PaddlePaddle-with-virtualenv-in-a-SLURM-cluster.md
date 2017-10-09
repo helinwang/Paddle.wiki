@@ -50,7 +50,8 @@ PARTITION        AVAIL  TIMELIMIT  NODES  STATE NODELIST
 K40x4_Paddle        up 8-04:00:00      4    mix svail-[4-7]
 ```
 
-From `TIMELIMIT`, we can see that the allocated resource will be released in 8 days and 4 hours. So **make sure to save the model if your training is longer than the time!**
+From `TIMELIMIT`, we can see that the allocated resource will be released in 8 days and 4 hours.
+**Please make sure to save the model if your training is longer than the time!**
 
 ### Run
 
