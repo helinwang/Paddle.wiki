@@ -16,11 +16,11 @@ Immediate:
 
 1.0 C++ Executor take ProgramDesc
 
-    After this multiple thread executor can start: need ProgramDesc as the entity to schedule OPs to the thread pool, not ProgramDescBind. Eventually we will change to ExecutionPlan, ProgramDesc is similar to ExecutionPlan, but ProgramDescBind is too different from ExecutionPlan.
+  After this multiple thread executor can start: need ProgramDesc as the entity to schedule OPs to the thread pool, not ProgramDescBind. Eventually we will change to ExecutionPlan, ProgramDesc is similar to ExecutionPlan, but ProgramDescBind is too different from ExecutionPlan.
 
 1.1 C++ Executor take ExecutionPlan
 
-    After this single node multiple GPU can start.
+  After this single node multiple GPU can start.
 
 1.2 Modular Python Executor:
 
