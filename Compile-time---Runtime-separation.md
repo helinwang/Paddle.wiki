@@ -14,8 +14,20 @@ ProgramDesc to ExecutionPlan
 
 Immediate:
 
-1.0 Executor take ProgramDesc -> after this multiple thread executor can start.
-1.1 Executor take ExecutionPlan -> after this single node multiple GPU can start.
+1.0 C++ Executor take ProgramDesc -> after this multiple thread executor can start.
+
+1.1 C++ Executor take ExecutionPlan -> after this single node multiple GPU can start.
+
+1.2 Modular Python Executor:
+
+[code](https://github.com/PaddlePaddle/Paddle/blob/develop/python/paddle/v2/fluid/executor.py#L92):
+```Python
+# implement local Python executor first, remote Python executor later.
+def run(program):
+  plan = planner.plan(program, local_devices)
+  fetch_vars = cpp_executor.run(plan, g_scope)
+  return fetch_vars
+```
 
 2.0 Attribute use [Attr proto message](https://github.com/PaddlePaddle/Paddle/blob/develop/paddle/framework/framework.proto#L35) only (any C++ trick to make coding easier?):  , currently: -> after this, multiple node can start. (otherwise we can't serialize the program correctly)
 
