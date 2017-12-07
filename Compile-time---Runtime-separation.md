@@ -15,7 +15,7 @@ ProgramDesc to ExecutionPlan
 Immediate:
 
 1. Executor take ProgramDesc
-1. Attriibute use proto message only: https://github.com/PaddlePaddle/Paddle/blob/develop/paddle/framework/framework.proto#L35 , currently:
+1. Attribute use [Attr proto message](https://github.com/PaddlePaddle/Paddle/blob/develop/paddle/framework/framework.proto#L35) only:  , currently:
 
 ```text
 $ cd paddle/paddle
