@@ -29,7 +29,7 @@ Immediate:
 
     Just place everything on CPU / GPU-0
 
-1. Modular Python Executor:
+1. Modular Python Executor
 
     [code](https://github.com/PaddlePaddle/Paddle/blob/develop/python/paddle/v2/fluid/executor.py#L92):
     ```Python
@@ -41,6 +41,7 @@ Immediate:
     ```
 
 1. single node multiple GPU planner
+
 
 ### Milestone 2
 
