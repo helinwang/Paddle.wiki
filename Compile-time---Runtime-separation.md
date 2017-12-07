@@ -19,6 +19,8 @@ Immediate:
 
 ```text
 $ cd paddle/paddle
+
+# use ack-grep on linux
 $ ack 'Attr<' |sed 's/Attr</|/' |awk -F'|' '{print $2}'|sed 's/>(/|/' |awk -F'|' '{print $1}'|sort|uniq
 AttrType
 T
