@@ -14,7 +14,7 @@ ProgramDesc to ExecutionPlan
 
 Immediate:
 
-1.0 C++ Executor take ProgramDesc -> after this multiple thread executor can start.
+1.0 C++ Executor take ProgramDesc -> after this multiple thread executor can start. (need ProgramDesc as the entity to schedule OPs to the thread pool, not ProgramDescBind. Eventually we will change to ExecutionPlan, ProgramDesc is similar to ExecutionPlan, but ProgramDescBind is too different from ExecutionPlan).
 
 1.1 C++ Executor take ExecutionPlan -> after this single node multiple GPU can start.
 
